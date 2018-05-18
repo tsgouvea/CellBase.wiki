@@ -1,3 +1,3 @@
 Welcome to the CellBase wiki!
 
-Checkout the [documentation](Cellbase-Documentation.md)
+Checkout the [documentation](https://github.com/tsgouvea/CellBase/wiki/Cellbase-Documentation)
